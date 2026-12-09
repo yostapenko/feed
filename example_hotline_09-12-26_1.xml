@@ -26,7 +26,7 @@
             <barcode>0190198233301</barcode>
             <vendor>Apple</vendor>
             <name>Test BA 1_1 iPad 2018 128GB Wi-Fi Gold</name>
-            <description>Test BA 2</description>
+            <description>Test BA 1_1</description>
             <url>http://shop.ua/1/2/123.html</url>
             <image>http://shop.ua/img/1/2/123.jpg</image>
             <priceRUAH>15400</priceRUAH>
@@ -41,6 +41,29 @@
             <shipping>1</shipping>
             <custom>1</custom>
         </item>
+         <item>
+            <id>3278098436674</id>
+            <categoryId>1</categoryId>
+            <code>MRJP2</code>
+            <barcode>0190198233301</barcode>
+            <vendor>Apple</vendor>
+            <name>Test BA 1_2 iPad 2018 128GB Wi-Fi Gold</name>
+            <description>Test BA 1_2</description>
+            <url>http://shop.ua/1/2/123.html</url>
+            <image>http://shop.ua/img/1/2/123.jpg</image>
+            <priceRUAH>15400</priceRUAH>
+            <priceRUSD>546</priceRUSD>
+            <stock>Під замовлення</stock>
+            <delivery id="1" cost="70" freeFrom="5000" />
+            <guarantee type="manufacturer">12</guarantee>
+            <param name="Країна виготовлення">Китай</param>
+            <param name="Оригінальність">Оригінал</param>
+            <payment type="cash-on-delivery" fee="2">true</payment>
+            <condition>0</condition>
+            <shipping>1</shipping>
+            <custom>1</custom>
+        </item>
+
 
     </items>
 </price>
